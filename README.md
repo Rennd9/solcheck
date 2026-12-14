@@ -19,8 +19,7 @@ checks a careful trader does manually into one paste-and-read screen.
 
 ## Live demo
 
-<!-- TODO (owner): replace with the deployed URL, e.g. GitHub Pages / Vercel / Netlify -->
-**Demo:** _add deployed URL here_
+**Demo:** https://rennd9.github.io/solcheck/
 
 ## Run locally
 
