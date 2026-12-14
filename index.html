@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SolCheck — Solana Pre-Swap Token Checker</title>
+<meta name="description" content="Paste a Solana token mint before you swap. Live CoinGecko market data + on-chain mint/freeze authority and holder concentration, with a transparent risk score.">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <img src="assets/logo.png" alt="SolCheck logo" width="48" height="48">
+  <div>
+    <h1>SolCheck</h1>
+    <p class="tag">Check a Solana token <em>before</em> you swap. Market data by CoinGecko, safety data straight from Solana.</p>
+  </div>
+</header>
+
+<main>
+  <section class="card">
+    <h2>🔎 Token checker</h2>
+    <p>Paste a Solana mint address, or search by name/symbol.</p>
+    <div class="row">
+      <input id="mint" type="text" spellcheck="false"
+        placeholder="Mint address, e.g. EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v (USDC)">
+      <button id="checkBtn">Check token</button>
+    </div>
+    <div class="row">
+      <input id="search" type="text" placeholder="…or search CoinGecko, e.g. bonk">
+      <button id="searchBtn" class="ghost">Search</button>
+    </div>
+    <div class="samples">
+      Try:
+      <button class="chip" data-mint="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v">USDC</button>
+      <button class="chip" data-mint="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">BONK</button>
+      <button class="chip" data-mint="JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN">JUP</button>
+      <button class="chip" data-mint="So11111111111111111111111111111111111111112">wSOL</button>
+    </div>
+    <div id="searchResults"></div>
+    <div id="result" aria-live="polite"></div>
+  </section>
+
+  <section class="card">
+    <h2>👛 Wallet digest</h2>
+    <p>Paste any public Solana wallet address. Read-only — SolCheck never asks for a seed phrase or private key and cannot move funds.</p>
+    <div class="row">
+      <input id="wallet" type="text" spellcheck="false" placeholder="Wallet address">
+      <button id="walletBtn">Digest</button>
+    </div>
+    <div id="walletResult" aria-live="polite"></div>
+  </section>
+
+  <section class="card">
+    <h2>🔥 Trending on CoinGecko</h2>
+    <div id="trending">Loading…</div>
+  </section>
+
+  <section class="card">
+    <h2>How the risk score works</h2>
+    <p>Transparent heuristic, not financial advice: not listed on CoinGecko +30 · mint authority active +25 ·
+    freeze authority active +15 · top-10 holders &gt;80% +20 (&gt;50% +12, &gt;30% +5) · liquidity &lt;$10K +15 (&lt;$100K +7) ·
+    extreme 24h move +8 · top-100 market cap −10. Unknown data adds uncertainty points and is shown as unknown — never treated as safe.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Market data by <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a> ·
+  On-chain data via Solana JSON-RPC · Not financial advice. Always verify the mint address from the project's official channels.</p>
+</footer>
+
+<script src="config.js" onerror="window.SOLCHECK_CONFIG=window.SOLCHECK_CONFIG||{}"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

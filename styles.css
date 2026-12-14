@@ -1,0 +1,22 @@
+:root{--bg:#0b1020;--card:#141b33;--ink:#e8ecf8;--mut:#9aa6c7;--acc:#14f195;--acc2:#9945ff;--warn:#ffb020;--bad:#ff5470}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:linear-gradient(160deg,#0b1020,#131a38);color:var(--ink);min-height:100vh}
+header{display:flex;gap:16px;align-items:center;padding:28px 20px 8px;max-width:880px;margin:auto}
+header img{border-radius:12px}h1{margin:0;font-size:32px;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{margin:4px 0;color:var(--mut)}main{max-width:880px;margin:auto;padding:12px 20px 32px;display:grid;gap:18px}
+.card{background:var(--card);border:1px solid #26305a;border-radius:16px;padding:20px}
+.card h2{margin-top:0}.row{display:flex;gap:10px;margin:10px 0;flex-wrap:wrap}
+input{flex:1;min-width:240px;padding:12px;border-radius:10px;border:1px solid #33407a;background:#0d1330;color:var(--ink);font-size:15px}
+button{padding:12px 18px;border:0;border-radius:10px;background:linear-gradient(90deg,var(--acc),#00c2ff);color:#04140c;font-weight:700;cursor:pointer}
+button.ghost{background:#26305a;color:var(--ink)}button:disabled{opacity:.55;cursor:wait}
+.chip{padding:6px 12px;border-radius:999px;background:#26305a;color:var(--ink);font-weight:600}
+.samples{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:14px 0}
+.stat{background:#0d1330;border-radius:12px;padding:12px}.stat b{display:block;font-size:19px;margin-top:2px}
+.stat span{color:var(--mut);font-size:13px}.pos{color:var(--acc)}.neg{color:var(--bad)}
+.score{font-size:44px;font-weight:800}.bar{height:12px;background:#26305a;border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--warn),var(--bad))}
+.err{background:#3a1220;border:1px solid var(--bad);padding:12px;border-radius:10px;white-space:pre-wrap}
+.note{color:var(--mut);font-size:14px}ul{margin:8px 0;padding-left:20px}
+table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #26305a;text-align:left}
+a{color:#7dd3fc}footer{max-width:880px;margin:auto;padding:0 20px 36px;color:var(--mut);font-size:14px}
+.coinhead{display:flex;gap:14px;align-items:center}.coinhead img{border-radius:50%}
